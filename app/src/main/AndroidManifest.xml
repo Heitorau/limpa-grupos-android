@@ -2,6 +2,10 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
+    <queries>
+        <package android:name="com.whatsapp" />
+    </queries>
+
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="Limpa Grupos"
